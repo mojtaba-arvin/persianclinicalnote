@@ -49,7 +49,7 @@ Persian-language support is part of the product concept, but implementation deta
 
 ## Project status
 
-<escape>**Status: product discovery and documentation.**</escape> The repository's engineering baseline, tests, and automation are inherited repository infrastructure; they are not evidence that the clinical product itself is implemented. Product claims should be updated only when supported by reviewed requirements, implementation, and relevant validation evidence.
+**Status: product discovery and documentation.** The repository's engineering baseline, tests, and automation are inherited repository infrastructure; they are not evidence that the clinical product itself is implemented. Product claims should be updated only when supported by reviewed requirements, implementation, and relevant validation evidence.
 
 ## Repository engineering reference
 
